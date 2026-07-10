@@ -1,0 +1,21 @@
+h1{
+    border: 2px solid black;
+    color: gray;
+    margin: 0;
+}
+img{
+    margin: 0 auto;
+    border: 2px solid black;
+    display: block;
+    width: 500px;
+}
+p{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+}
+body {
+    background-color: antiquewhite
+}
+html{
+    background-color:antiquewhite;
+}
